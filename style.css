@@ -16,6 +16,7 @@
 
 html, body {
   min-height: 100vh;
+  min-height: 100dvh;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
@@ -108,7 +109,7 @@ html, body {
 #main-img {
   display: block;
   width: 100%;
-  max-width: 500px;
+  max-width: 450px;
   background: var(--bg);
   cursor: crosshair;
 }
